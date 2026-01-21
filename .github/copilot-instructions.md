@@ -1,0 +1,8 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements - Creating a simple Python calculator with basic arithmetic operations
+- [x] Scaffold the Project - Python calculator project with main module and utilities
+- [ ] Install Required Extensions
+- [ ] Compile the Project
+- [ ] Create and Run Task
+- [ ] Launch the Project
+- [ ] Ensure Documentation is Complete
